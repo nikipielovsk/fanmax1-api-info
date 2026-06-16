@@ -1,0 +1,1 @@
+# fanmax1-api-info
